@@ -5,7 +5,7 @@ body {
 }
 
 .p{
-    font-size: 8px;
+    font-size: 5px;
     line-height: 8px;
     text-align:justify;
     background-size: cover;
@@ -17,3 +17,4 @@ body {
     -webkit-text-fill-color: rgba(42, 16, 16, 0);
     color: transparent;
 }
+
